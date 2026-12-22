@@ -24,7 +24,7 @@
         "express": "^5.2.1",
         "jsdom": "^26.0.0",
         "multer": "^2.4.0",
-        "mysql2": "^3.23.1"
+        "mysql2": "^3.25.0"
     },
     "devDependencies": {
         "@types/compression": "^1.7.5",
